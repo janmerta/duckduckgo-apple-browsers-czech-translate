@@ -157,6 +157,7 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachments.limit-err
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachments.pasted-image-name
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachments.screenshot-failed
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachments.screenshot-name
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.character-count
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.chrome.hide-ask-duckai-button
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.chrome.hide-duckai-button
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.chrome.hide-sidebar-button
@@ -225,6 +226,14 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.model-picker.section.
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.omnibar.image-gen-placeholder
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.omnibar.image-gen-with-attachment-placeholder
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.omnibar.placeholder
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.pasted-text-attachment.accessibility-format
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.pasted-text-attachment.remove
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.pasted-text-attachment.title
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.pasted-text-attachment.tooltip
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.pasted-text-editor.over-limit
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.pasted-text-editor.save
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.pasted-text-editor.subtitle
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.prompt.over-limit-error
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.reasoning-effort-picker-button.tooltip
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.reasoning-effort.fast.subtitle
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.reasoning-effort.fast.title
@@ -2355,6 +2364,74 @@ macOS/DuckDuckGoVPN/Localizable.xcstrings	vpn.status-view.excluded-domains.menu-
 macOS/DuckDuckGoVPN/Localizable.xcstrings	vpn.status-view.faq.menu-item.title
 macOS/DuckDuckGoVPN/Localizable.xcstrings	vpn.status-view.send-feedback.menu-item.title
 macOS/DuckDuckGoVPN/Localizable.xcstrings	vpn.status-view.vpn-settings.menu-item.title
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	%@: %@
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	%lld logs
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	2000
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	AND
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Active:
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Add other address
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Add other name
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Address
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Age (years)
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Auto-scroll
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Birth year (YYYY)
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Cancel
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Categories:
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Check for email confirmation
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	City
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Clear
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Continue opt-out
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Custom Category
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Custom Subsystem
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	DBP API endpoint: %@
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	DataBrokerProtection Log Monitor
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Details
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Dismiss
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Edit Presets
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Enter category (e.g. "PixelKit" for pixels)
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Enter subsystem (e.g. "Pixel" for pixels)
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Export as CSV
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Export currently visible logs to Desktop
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	First name
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Force Removal
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Kind
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Last name
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Levels:
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Load Preset...
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Match
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Middle
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Monitoring
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Name
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	No events yet.
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	No results yet.
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	No selection
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	OK
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	OR
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Opt-out Selected
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Personal Information Removal
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Please enter broker JSON to enable scan
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Profile Query
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Refresh
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Relatives
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Retain:
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Run
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Save Form as Preset
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Save Presets
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Scan
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Search logs...
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Select a row to opt out
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Selected Row Details:
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Start
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	State (two characters format)
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Stop
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Stopped
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Subsystem:
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Summary
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Time
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	Type to search
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	logs
+macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	macOS App version: %@
 macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	pir.assisted.address
 macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	pir.assisted.back
 macOS/LocalPackages/DataBrokerProtection-macOS/Sources/DataBrokerProtection-macOS/Resources/Localizable.xcstrings	pir.assisted.cancel
@@ -2473,6 +2550,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/de.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2491,6 +2570,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/es.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2505,6 +2586,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/fr.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2519,6 +2602,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/it.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2533,6 +2618,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/nl.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2547,6 +2634,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pl.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2561,6 +2650,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/pt.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2575,6 +2666,8 @@ macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.l
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.failure.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.interrupted.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.interrupted.notification.title
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.signed.out.notification.body
+macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.signed.out.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.subtitle
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.strict.routing.reminder.notification.title
 macOS/LocalPackages/NetworkProtectionMac/Sources/VPNNotifications/Resources/ru.lproj/Localizable.strings	vpn.success.notification.subtitle
@@ -2588,6 +2681,18 @@ macOS/LocalPackages/PreferencesUI-macOS/Sources/PreferencesUI-macOS/Resources/Lo
 macOS/LocalPackages/PreferencesUI-macOS/Sources/PreferencesUI-macOS/Resources/Localizable.xcstrings	preferences.status-indicator.on
 macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Change Tier
 macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Close
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Copy
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Force Refresh
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Invalidate
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Invalidate Refresh Token
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Invalidate the %@ refresh token on the server?
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Local
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Local Valid (refresh if expired)
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	OK
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Reload
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Remove
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Remove From Keychain
+macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	Remove the %@ from the keychain?
 macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	black-friday.campaign.preferences.cta
 macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	subscription.add.subscription.modal.title
 macOS/LocalPackages/SubscriptionUI/Sources/SubscriptionUI/Resources/Localizable.xcstrings	subscription.add.via.apple.account.button.title
@@ -2824,10 +2929,15 @@ macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcst
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.copied
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.copy-confirmation-message
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.copy-confirmation-title
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.enter-step-1
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.enter-step-1-detail
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.enter-step-3
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.enter-tab
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.enter-title
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.example-code
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.pairing-url.enter-title
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.pairing-url.scan-step-1
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.pairing-url.scan-step-1-detail
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.paste-code
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.scan-step-1
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	preferences.sync.sync-with-another-device-v2.scan-step-1-detail
