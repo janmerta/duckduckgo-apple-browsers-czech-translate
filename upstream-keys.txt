@@ -1703,8 +1703,8 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.about.update-inf
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.about.update-info.appstore.settings
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.about.update-info.sparkle
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.accessibility
-macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.ad-blocking.description
-macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.ad-blocking.youtube-section-header
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.ad-blocking.header.description
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.ad-blocking.youtube-section-title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.add-DuckDuckGo-to-dock
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.add-to-dock
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.add-to-dock.instructions
@@ -1765,6 +1765,13 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.reopen-windows
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.scam-blocker.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.scam-blocker.toggle-caption
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.scam-blocker.toggle-label
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.description
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.disclaimer
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.option.always
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.option.ask-to-skip
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.option.never
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.popover.disclaimer
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.set-as-default
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.shortcuts
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.show-home
@@ -1801,6 +1808,7 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.website-permissi
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.disabled-until-relaunch
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.explanation
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.explanation.with-segment-skip
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.learn-more
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.popover.always-off
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.popover.always-on
@@ -1811,7 +1819,7 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-block
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.popover.row-description
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.popover.row-title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.toggle
-macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.toggle.footer
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.toggle.disclaimer
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.unavailable.message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.youtube-ad-blocking.unavailable.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	prefrences.sync.bad.request.description
