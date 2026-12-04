@@ -1771,6 +1771,7 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.opt
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.option.ask-to-skip
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.option.never
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.popover.disclaimer
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.popover.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.segment-skip.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.set-as-default
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.shortcuts
@@ -2139,6 +2140,7 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.excluded.apps.add.app
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.excluded.apps.description
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.excluded.apps.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.excluded.domains.add.domain
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.excluded.domains.reconnect.notice
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.excluded.domains.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.excluded.sites.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	vpn.exclusions.title
@@ -2319,6 +2321,9 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.store.error.ti
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.store.error.unsupported
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.store.remove.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.unnamed
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.updatePermissions.accept
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.updatePermissions.message
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.updatePermissions.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	whats.new.menu.item
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	win-back.campaign.last-day.message.cta
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	win-back.campaign.last-day.message.text
