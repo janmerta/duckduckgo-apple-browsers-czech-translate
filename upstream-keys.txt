@@ -2040,6 +2040,9 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.close-setup-improved.co
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.close-setup-v2.confirmation.action
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.close-setup-v2.confirmation.message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.close-setup-v2.confirmation.title
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.login-notification.body
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.login-notification.plural-body
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.login-notification.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.pairing-v2.confirmation.action
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.pairing-v2.confirmation.ddg.message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	sync.pairing-v2.confirmation.third-party.message
@@ -3025,6 +3028,13 @@ macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcst
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.new-synced-devices.message
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.new-synced-devices.more
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.new-synced-devices.title
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.notifications.card-title
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.notifications.denied-description
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.notifications.denied-description.monterey
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.notifications.description
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.notifications.dismiss
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.notifications.enable
+macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.notifications.toggle
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.warning.data-syncing-disabled-upgrade-required
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.warning.sync-paused
 macOS/LocalPackages/SyncUI-macOS/Sources/SyncUI-macOS/Resources/Localizable.xcstrings	sync.warning.sync-unavailable
