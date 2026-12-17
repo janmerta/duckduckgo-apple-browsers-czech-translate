@@ -633,6 +633,7 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.got-it
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.ntp.try-a-site.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.subscription-upsell.accept-button
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.subscription-upsell.decline-button
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.subscription-upsell.duckai.message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.subscription-upsell.message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.subscription-upsell.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	contextual.onboarding.thats-duck-ai.message
@@ -1737,8 +1738,6 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.aiFeatures
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance.address-bar
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance.customize-background
-macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance.force-dark-mode-on-websites
-macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance.force-dark-mode-on-websites.footer
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance.show-aichat
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance.show-aichat-shortcut
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	preferences.appearance.show-aichat-toggle
