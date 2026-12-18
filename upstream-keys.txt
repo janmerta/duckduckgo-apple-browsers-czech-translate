@@ -155,6 +155,10 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupporte
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupported.file.type.model
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupported.file.type.multiple
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupported.file.type.single
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupported.model.attachments
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupported.model.files
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupported.model.images
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachment.unsupported.model.pdfs
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachments.limit-error
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachments.pasted-image-name
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	aichat.attachments.screenshot-failed
@@ -796,6 +800,7 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.delete-all-chats
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.delete-all-chats.alert-message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.delete-all-chats.confirm-button
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.delete-all-chats.dialog-title
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.import-chats
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.new-chat
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.new-image-chat
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	duckai.menu.new-voice-chat
@@ -2284,9 +2289,13 @@ macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.permissions.ta
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.permissions.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.permissions.topSites
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.permissions.website
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.addressBar.subtitle
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.addressBar.title
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.discover.button
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.discover.message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.discover.title
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.emptyState.button
+macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.emptyState.install.caption
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.install.button
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.install.message
 macOS/DuckDuckGo/Localization/Localizable.xcstrings	webExtensions.promo.install.title
